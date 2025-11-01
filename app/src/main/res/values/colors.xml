@@ -1,0 +1,9 @@
+<resources>
+    <color name="purple_700">#3700B3</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- 필요하면 기존 값도 유지 -->
+    <color name="md_theme_light_primary">#2E7D32</color>
+    <color name="md_surface">#F5FBF7</color>
+</resources>

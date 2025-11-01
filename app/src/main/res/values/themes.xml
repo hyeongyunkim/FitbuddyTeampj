@@ -1,0 +1,9 @@
+<!-- app/src/main/res/values/themes.xml -->
+<resources>
+    <!-- 앱 기본 테마 -->
+    <style name="Theme.FitBuddyCompose" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 필요시 색상 커스텀. 없으면 생략해도 됨 -->
+        <item name="android:statusBarColor">@color/purple_700</item>
+        <item name="android:navigationBarColor">@color/black</item>
+    </style>
+</resources>
